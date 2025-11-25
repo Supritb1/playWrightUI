@@ -1,0 +1,25 @@
+{
+  "name": "playwright-cucumber-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --require-module ts-node/register --require \"features/**/*.ts\" --format json:reports/cucumber-report.json features/registration.feature",
+    "test:excel": "npm run test:report",
+    "report": "ts-node generate-report.ts",
+    "test:report": "cmd /c \"npm run test || exit 0\" && npm run report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.3.0",
+    "@playwright/test": "^1.52.0",
+    "playwright": "^1.52.0",
+    "@types/node": "^22.15.18",
+    "cucumber-html-reporter": "^7.2.0",
+    "exceljs": "^4.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}

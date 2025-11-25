@@ -1,0 +1,317 @@
+[
+  {
+    "description": "    As a user\n    I want to register for an account\n    So that I can access the application",
+    "elements": [
+      {
+        "description": "",
+        "id": "registration-feature;validating-the-registration-feature",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Validating the Registration Feature",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1769562899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I navigate to the registration page",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2516097900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I enter the name as \"Rahul Arora\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 179841100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "I enter the phone number as \"9711111558\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 104085900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter the email as \"trainer@way2automation.com\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 125953799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I select the country as \"India\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 99202900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I enter the city as \"Noida\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 336865400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I enter the username as \"rahul123\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 259310700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I enter the password as \"rahul123\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92606200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "I click the register button",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2171356300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 361799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 472937299
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "registration-feature;validating-the-registration-feature",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "Validating the Registration Feature",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 946146899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I navigate to the registration page",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1293302499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I enter the name as \"Raman Arora\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 219679500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "I enter the phone number as \"9711191558\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 384952300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter the email as \"info@way2automation.com\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 264171100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I select the country as \"Germany\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 98385999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I enter the city as \"Berlin\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 104348999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I enter the username as \"raman123\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 113487799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I enter the password as \"raman123\"",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78441299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "I click the register button",
+            "match": {
+              "location": "features\\step_definitions\\registration.steps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2187630799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 322199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 513725500
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "registration-feature",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Registration Feature",
+    "tags": [],
+    "uri": "features\\registration.feature"
+  }
+]

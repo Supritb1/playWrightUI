@@ -1,0 +1,15 @@
+{
+  "cucumberautocomplete.steps": [
+    "features/step_definitions/**/*.ts"
+  ],
+  "cucumberautocomplete.syncFeatures": "features/**/*.feature",
+  "cucumberautocomplete.strictGherkinCompletion": false,
+  "cucumberautocomplete.smartSnippets": true,
+  "cucumberautocomplete.skipDocStringsFormat": false,
+  "cucumberautocomplete.formattersPath": "",
+  "editor.quickSuggestions": {
+    "comments": false,
+    "strings": true,
+    "other": true
+  }
+}
